@@ -1,4 +1,4 @@
-from models.cnn_kanji_model import ImageModel, CNNKanjiModel
+from src.models.cnn_kanji_model import ImageModel, CNNKanjiModel
 from functools import lru_cache
 import os
 

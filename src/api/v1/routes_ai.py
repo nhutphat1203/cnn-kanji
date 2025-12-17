@@ -5,8 +5,8 @@ from PIL import Image
 from fastapi import APIRouter, UploadFile, File, Depends, HTTPException
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel
-from core.deps import get_reg_kanji_model, get_model
-from core.logger import setup_logger
+from src.core.deps import get_reg_kanji_model, get_model
+from src.core.logger import setup_logger
 
 logger = setup_logger()
 router = APIRouter()

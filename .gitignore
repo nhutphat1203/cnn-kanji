@@ -209,3 +209,32 @@ __marimo__/
 
 # Data collect
 src/models/test/
+
+# Machine Learning specific
+# Large model files (consider using Git LFS if needed)
+*.h5
+*.hdf5
+*.keras
+*.pb
+*.pth
+*.ckpt
+*.pkl
+*.joblib
+saved_model/
+checkpoints/
+
+# Training artifacts
+logs/
+runs/
+experiments/
+wandb/
+mlruns/
+
+# Dataset directories (if containing large training data)
+# Uncomment if you don't want to track image datasets:
+# images/
+# augmented_images/
+
+# Jupyter Notebook outputs (keeps notebooks but removes output)
+# Uncomment to clean notebook outputs:
+# *.ipynb

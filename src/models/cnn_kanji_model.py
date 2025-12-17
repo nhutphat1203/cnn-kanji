@@ -1,5 +1,5 @@
 from typing import List, Tuple
-from core.logger import setup_logger
+from src.core.logger import setup_logger
 import tensorflow as tf
 import numpy as np
 import io
